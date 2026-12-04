@@ -8,11 +8,21 @@
 </head>
 <body data-page="customers">
   <div class="layout">
-    <aside class="sidebar"><h2>🏦 BankMS</h2><nav class="nav">
-      <a href="dashboard.html">Dashboard</a><a class="active" href="customers.html">Customers</a><a href="accounts.html">Accounts</a><a href="loans.html">Loans</a><a href="payments.html">Payments</a>
-    </nav></aside>
+    <aside class="sidebar">
+      <div class="brand">BankMS</div>
+      <nav class="nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a class="active" href="customers.html">Customers</a>
+        <a href="accounts.html">Accounts</a>
+        <a href="loans.html">Loans</a>
+        <a href="payments.html">Payments</a>
+      </nav>
+      <div class="sidebar-footer">Bank Management System</div>
+    </aside>
     <main class="main">
-      <h1>Customer Module</h1>
+      <header class="page-header">
+        <div><h1>Customers</h1><p>Create and manage customer records</p></div>
+      </header>
       <div id="alert" class="alert"></div>
       <section class="panel">
         <form id="customerForm">

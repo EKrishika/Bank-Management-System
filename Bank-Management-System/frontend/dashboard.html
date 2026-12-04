@@ -9,7 +9,7 @@
 <body data-page="dashboard">
   <div class="layout">
     <aside class="sidebar">
-      <h2>🏦 BankMS</h2>
+      <div class="brand">BankMS</div>
       <nav class="nav">
         <a class="active" href="dashboard.html">Dashboard</a>
         <a href="customers.html">Customers</a>
@@ -17,9 +17,12 @@
         <a href="loans.html">Loans</a>
         <a href="payments.html">Payments</a>
       </nav>
+      <div class="sidebar-footer">Bank Management System</div>
     </aside>
     <main class="main">
-      <h1>Dashboard</h1>
+      <header class="page-header">
+        <div><h1>Dashboard</h1><p>Overview of banking operations</p></div>
+      </header>
       <div id="alert" class="alert"></div>
       <section class="card-grid">
         <div class="card"><h3>Total Customers</h3><p id="total_customers">0</p></div>
